@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Player de Música</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Navegação -->
+    <nav class="navegacao">
+        <h1>Meu Player</h1>
+        <ul class="menu">
+            <li><button class="ativo" data-aba="musicas">Músicas</button></li>
+            <li><button data-aba="albuns">Álbuns</button></li>
+            <li><button data-aba="artistas">Artistas</button></li>
+            <li><button data-aba="playlists">Playlists</button></li>
+        </ul>
+    </nav>
+
+    <!-- Container principal -->
+    <main class="container">
+        <!-- Seção de músicas -->
+        <section class="secao-conteudo ativo" id="musicas">
+            <h2>Músicas Populares</h2>
+            <div id="lista-de-musicas" class="grid-container"></div>
+        </section>
+
+        <!-- Seção de álbuns -->
+        <section class="secao-conteudo" id="albuns">
+            <h2>Álbuns em Destaque</h2>
+            <div id="lista-de-albuns" class="grid-container"></div>
+        </section>
+
+        <!-- Seção de artistas -->
+        <section class="secao-conteudo" id="artistas">
+            <h2>Artistas Populares</h2>
+            <div id="lista-de-artistas" class="grid-container"></div>
+        </section>
+
+        <!-- Seção de playlists -->
+        <section class="secao-conteudo" id="playlists">
+            <h2>Minhas Playlists</h2>
+            <div id="lista-de-playlists" class="grid-container"></div>
+        </section>
+    </main>
+    <script src="app.js"></script>
+</body>
+</html>
